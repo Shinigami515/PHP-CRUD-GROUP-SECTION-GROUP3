@@ -10,10 +10,10 @@ A PHP and MySQL-based web application for managing student records using CRUD op
 
 ## Group Members and Responsibilities
 Member  Responsibility 
-Member 1 – [numi] - Database and CREATE 
-Member 2 – Dagmil, Ernest Angelo A. - READ and SEARCH 
-Member 3 – [nime] - UPDATE 
-Member 4 – [nami] - DELETE and Integration 
+- Member 1 – [numi] - Database and CREATE 
+- Member 2 – Dagmil, Ernest Angelo A. - READ and SEARCH 
+- Member 3 – [nime] - UPDATE 
+- Member 4 – [nami] - DELETE and Integration 
 
 ## Technologies Used
 - PHP
