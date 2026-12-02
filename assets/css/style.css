@@ -1,0 +1,6 @@
+body { background: #f6f8fb; min-height: 100vh; }
+.navbar-brand { letter-spacing: .2px; }
+.card { border: 0; border-radius: .8rem; }
+.table th { white-space: nowrap; }
+.table td { vertical-align: middle; }
+footer { background: #fff; }
