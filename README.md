@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Information Management System
 
 A PHP and MySQL CRUD application for the Group Laboratory Activity. It demonstrates Create, Read, Update, and Delete operations for student records.
@@ -50,3 +51,33 @@ All members should review the complete application, test their assigned features
 ## Notes
 - This is a classroom starter project, not a production student-record platform. Before real deployment, add authentication and role-based authorization, HTTPS, backups, and stronger operational protections.
 - Bootstrap is loaded from its public CDN, so an internet connection is needed for Bootstrap styling unless the files are downloaded locally.
+=======
+# PHP-CRUD-GROUP-SECTION-GROUP3
+# Student Information Management System
+
+## Project Description
+A PHP and MySQL-based web application for managing student records using CRUD operations.
+
+## Group Information
+- Group Number: 3
+- Section: 3H
+
+## Group Members and Responsibilities
+Member  Responsibility 
+- Member 1 – [numi] - Database and CREATE 
+- Member 2 – Dagmil, Ernest Angelo A. - READ and SEARCH 
+- Member 3 – [nime] - UPDATE 
+- Member 4 – Tabarrejo, Van Laurenz V. - DELETE and Integration 
+
+## Technologies Used
+- PHP
+- MySQL
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+- XAMPP
+
+
+
+>>>>>>> 8ad1794956f15653542d2c6cd8766b04011f7217
